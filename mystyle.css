@@ -412,6 +412,7 @@ h1#shopname span {
     grid-template-columns: repeat(auto-fit, minmax(40rem, 1fr));
     gap: 4rem;
     margin-bottom: 4rem;
+    margin-top: 4rem;
 }
 
 .menu-category {
