@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="mystyle.css">
 </head>
 
-<!--(2025 Chanitnan Kitnantakhun - CS100 Assignment 1)-->
+<!--(2025 Chanitnan Kitnantakhun - CS100 Assignment 2)-->
 <body>
     <header>
         <a href="#" class="logo">Chanitnan shop</a>
@@ -19,13 +19,13 @@
         </div>
     </header>
 
-    <section class="main" id="home">
+    <section id="home">
 
-            <h1 id="shopname">☕ <span> : rendezvous-cafe</span></h1>
+        <h1 id="shopname"><span> : rendezvous-cafe :</span></h1>
         <div class="video-content-section">
             <div class="mainvid">
                 <div class="video-container">
-                    <h2 class="video-title">🎥 Introduction 🎥</h2>
+                    <h2 class="video-title"> Introduction </h2>
                     <video controls preload="metadata" style="background: #000;">
                         <source src="resources/shopintro.mp4" type="video/mp4">
                         Your browser does not support the video tag.
@@ -34,19 +34,25 @@
                 </div>
             </div>
 
-<div class="content">
-    <h3 class="maintext">"Your daily rendezvous."</h3>
-    <p><b>Welcome to Rendezvous Café </b> - your cozy corner for mornings, afternoons, and everything in between.
-    Start your day with a freshly made breakfast , pair it with a perfectly brewed coffee or a refreshing drink, 
-    and treat yourself to our homemade cakes. Whether you're here for a quick bite, 
-    a sweet indulgence, or a relaxing catch-up with friends <br><br><b>Rendezvous Café is the place where flavors and moments meet.</b></p>
-</div>
+            <div class="content">
+                <h3 class="maintext">"Your daily rendezvous."</h3>
+                <p>Welcome to Rendezvous Café - your cozy corner for mornings, afternoons, and everything in between.
+                Start your day with a freshly made breakfast , pair it with a perfectly brewed coffee or a refreshing drink, 
+                and treat yourself to our homemade cakes. Whether you're here for a quick bite, or a relaxing catch-up with friends 
+                <br><br><span>Café is the place where flavors and moments meet.</span></p>
+            </div>
         </div>
-
+        <h1 class="menu-title">Check out our menu</h1>
+        <div class="Pagesbox">
+            <a href="my1stcategory.html"><button class="page-btn">Drinks</button></a>
+            <a href="my2ndcategory.html"><button class="page-btn">Bakery</button></a>
+        </div>
+    
         <div class="favorite-menu-section">
             <table class="product-table">
                 <thead class="table-header">
                     <tr>
+                        <th>Rank</th>
                         <th>Customer Favorites</th>
                         <th>Price</th>
                         <th>Picture</th>
@@ -54,6 +60,7 @@
                 </thead>
                 <tbody class="table-body">
                     <tr>
+                        <td>1</td>
                         <td>New York Cheesecake</td>
                         <td>$5.95</td>
                         <td class="picture-cell">
@@ -62,6 +69,7 @@
                         </td>
                     </tr>
                     <tr>
+                        <td>2</td>
                         <td>Iced Latte</td>
                         <td>$4.95</td>
                         <td class="picture-cell">
@@ -70,6 +78,7 @@
                         </td>
                     </tr>
                     <tr>
+                        <td>3</td>
                         <td>Chocolate Fudge Cake</td>
                         <td>$5.75</td>
                         <td class="picture-cell">
@@ -81,143 +90,10 @@
             </table>
         </div>
 
-        <div class="full-menu-section">
-            <h2 class="menu-title"> > Full Menu < </h2>
-            <div class="menu-grid">
-                <div class="menu-category">
-                    <h3 class="category-title">☕ Coffee & Espresso</h3>
-                    <div class="menu-item">
-                        <span class="item-name">Espresso</span>
-                        <span class="item-price">$2.50</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Americano</span>
-                        <span class="item-price">$3.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Cappuccino</span>
-                        <span class="item-price">$4.50</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Latte</span>
-                        <span class="item-price">$4.75</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Mocha</span>
-                        <span class="item-price">$5.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Macchiato</span>
-                        <span class="item-price">$4.95</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">French Press</span>
-                        <span class="item-price">$3.75</span>
-                    </div>
-                </div>
-
-                <div class="menu-category">
-                    <h3 class="category-title">🧊 Cold Beverages</h3>
-                    <div class="menu-item">
-                        <span class="item-name">Iced Coffee</span>
-                        <span class="item-price">$3.50</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Cold Brew</span>
-                        <span class="item-price">$4.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Iced Latte</span>
-                        <span class="item-price">$4.95</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Iced Caramel Macchiato</span>
-                        <span class="item-price">$5.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Frappé</span>
-                        <span class="item-price">$5.75</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Iced Tea</span>
-                        <span class="item-price">$2.95</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Fresh Lemonade</span>
-                        <span class="item-price">$3.25</span>
-                    </div>
-                </div>
-
-                <div class="menu-category">
-                    <h3 class="category-title">🍵 Tea & Hot Drinks</h3>
-                    <div class="menu-item">
-                        <span class="item-name">Earl Grey Tea</span>
-                        <span class="item-price">$2.75</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Green Tea</span>
-                        <span class="item-price">$2.75</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Chamomile Tea</span>
-                        <span class="item-price">$2.95</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Chai Latte</span>
-                        <span class="item-price">$4.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Hot Chocolate</span>
-                        <span class="item-price">$3.95</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Matcha Latte</span>
-                        <span class="item-price">$4.75</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Golden Turmeric Latte</span>
-                        <span class="item-price">$4.50</span>
-                    </div>
-                </div>
-                <div class="menu-category">
-                    <h3 class="category-title">🍰 Cakes & Desserts</h3>
-                    <div class="menu-item">
-                        <span class="item-name">New York Cheesecake</span>
-                        <span class="item-price">$5.95</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Blueberry Cheesecake</span>
-                        <span class="item-price">$6.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Chocolate Fudge Cake</span>
-                        <span class="item-price">$5.75</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Red Velvet Cake</span>
-                        <span class="item-price">$5.50</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Carrot Cake</span>
-                        <span class="item-price">$5.25</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Tiramisu</span>
-                        <span class="item-price">$6.50</span>
-                    </div>
-                    <div class="menu-item">
-                        <span class="item-name">Apple Pie Slice</span>
-                        <span class="item-price">$4.95</span>
-                    </div>
-                </div>
-                </div>
-            </div>
-        </div>
     </section>
 
     <footer class="footer">
         <h3>📞 Contact >0xx-xxx-xxxx</h3>
     </footer>
-
 </body>
 </html>
